@@ -363,3 +363,10 @@ dialog[cmdk-dialog] {
   padding: 0;
   margin: 0;
 }
+
+/* Square corners everywhere except the dock. */
+*:not([data-dock], [data-dock] *),
+*:not([data-dock], [data-dock] *)::before,
+*:not([data-dock], [data-dock] *)::after {
+  border-radius: 0 !important;
+}

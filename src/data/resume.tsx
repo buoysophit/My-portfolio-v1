@@ -9,7 +9,7 @@ export const DATA = {
   location: "Cambodia, Phnom Penh",
   locationLink: "https://www.google.com/maps/place/cambodia+phnom+penh",
   description:
-    "Computer Science Student. Passionate about technology software development problem-solving Experienced in building web, mobile, and desktop solutions.",
+    "Computer Science student in Phnom Penh, Cambodia, passionate about software development and problem-solving. Experienced in building web, mobile, and desktop solutions.",
   summary:
     "Buoy Sophit, a Bachelor of Computer Science student at Royal University of Phnom Penh. Passionate about IT, software development, and networking. Experienced in school projects and practical related work",
   avatarUrl: "/me.jpg",

@@ -9,6 +9,9 @@ import { Badge } from "@/components/ui/badge";
 
 const BLUR_FADE_DELAY = 0.04;
 
+// DATA.projects is listed oldest first, so take the last few and flip them.
+const LATEST_PROJECTS = DATA.projects.slice(-4).reverse();
+
 export default function Projects() {
   return (
     <section id="projects">
@@ -24,7 +27,7 @@ export default function Projects() {
         </div>
       </BlurFade>
       <div className="space-y-6">
-        {DATA.projects.map((project, id) => (
+        {LATEST_PROJECTS.map((project, id) => (
           <BlurFade key={project.title} delay={BLUR_FADE_DELAY * 10 + id * 0.05}>
             <div className="group space-y-2">
               {/* Title + Links */}
